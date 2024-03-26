@@ -9,3 +9,6 @@ By default, Shiny limits file uploads to 5MB per file. If you have data files bi
 `options(shiny.maxRequestSize=30*1024^2)`
 
 This increases your maximum upload size to 30MB.
+
+* Getting a wrong map (distribution doesn't fit the coordinate data)
+By default, all users will be in the same R session. If several groups are working at the same time, there is a possibility that one group will get the map made from another group's data instead.
