@@ -12,3 +12,6 @@ This increases your maximum upload size to 30MB.
 
 * Getting a wrong map (distribution doesn't fit the coordinate data)
 By default, all users will be in the same R session. If several groups are working at the same time, there is a possibility that one group will get the map made from another group's data instead.
+
+https://shiny.posit.co/r/articles/improve/scoping/
+After reading this, I think what is put in the 'server' section should run separately for each person if I am understanding it correctly. Why did people's maps get messed up?? Still no idea...
